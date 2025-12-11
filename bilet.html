@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilet Alış - Heydər Əliyev Mərkəzi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        .header { background-color: #333; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .header a { color: white; text-decoration: none; margin-left: 20px; padding: 5px 10px; border-radius: 4px; }
+        .header a:hover { background-color: #575757; }
+        .bilet-section { padding: 40px; max-width: 800px; margin: 20px auto; background-color: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h2 { color: #e62020; border-bottom: 2px solid #e62020; padding-bottom: 10px; margin-bottom: 30px; }
+        .ticket-item { margin-bottom: 25px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; }
+        .ticket-item h3 { margin-top: 0; color: #333; }
+        .ticket-item p { margin: 5px 0; }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input[type="number"], input[type="email"], input[type="tel"], select { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .checkout-btn { background-color: #008000; color: white; padding: 15px 25px; border: none; border-radius: 8px; cursor: pointer; font-size: 1.1em; margin-top: 30px; width: 100%; }
+        .checkout-btn:hover { background-color: #006400; }
+        .language-selector a { color: white; margin-left: 10px; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <a href="index.html">HEYDAR ALIYEV CENTER</a>
+        </div>
+        <div class="menu">
+            <a href="index.html">Ana Səhifə</a>
+            <a href="bilet.html">🎟️ Rezervasiya və Bilet Al</a>
+        </div>
+        <div class="language-selector">
+            <a href="#">AZ</a> | <a href="#">EN</a>
+        </div>
+    </div>
+
+    <div class="bilet-section">
+        <h2>🎟️ Onlayn Bilet Alışı</h2>
+        
+        <form action="#" method="post">
+            
+            <div class="ticket-item">
+                <h3>Muzey və Sərgilər Turu (Böyüklər üçün)</h3>
+                <p><strong>Qiymət:</strong> 10 AZN</p>
+                <label for="muzey_sayi">Sayı:</label>
+                <input type="number" id="muzey_sayi" name="muzey_sayi" min="0" value="0">
+            </div>
+
+            <div class="ticket-item">
+                <h3>Klassik Avtomobillər Sərgisi</h3>
+                <p><strong>Qiymət:</strong> 10 AZN</p>
+                <label for="klassik_sayi">Sayı:</label>
+                <input type="number" id="klassik_sayi" name="klassik_sayi" min="0" value="0">
+            </div>
+            
+            <div class="ticket-item">
+                <h3>Bələdçi Xidməti (Ekskursiya)</h3>
+                <p>2 nəfərə qədər: **20 AZN** | 4 və daha çox nəfər üçün qrup: **40 AZN**</p>
+                <label for="beledci_nov">Bələdçi Paketi Seçimi:</label>
+                <select id="beledci_nov" name="beledci_nov">
+                    <option value="yoxdur">Bələdçi İstemirəm</option>
+                    <option value="qrup2">2 nəfərə qədər (20 AZN)</option>
+                    <option value="qrup4plus">4+ nəfərlik qrup (40 AZN)</option>
+                </select>
+                
+                <label for="beledci_dil">Ekskursiya Dili Seçimi:</label>
+                <select id="beledci_dil" name="beledci_dil">
+                    <option value="az">Azərbaycan</option>
+                    <option value="en">İngilis</option>
+                    <option value="ru">Rus</option>
+                    <option value="tr">Türk</option>
+                    <option value="fr">Fransız</option>
+                    <option value="jp">Yapon</option>
+                    <option value="es">İspan</option>
+                </select>
+            </div>
+
+            <hr>
+
+            <h3>Qonaq Məlumatları</h3>
+            
+            <label for="email">Email Ünvanı (Bilet üçün):</label>
+            <input type="email" id="email" name="email" required placeholder="nümunə@email.com">
+
+            <label for="telefon">Telefon Nömrəsi:</label>
+            <input type="tel" id="telefon" name="telefon" required placeholder="+994 50 XXX XX XX">
+
+            <button type="submit" class="checkout-btn">Ödənişə Keçid (Sadəcə Dizayn)</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
